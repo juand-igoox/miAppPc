@@ -1,0 +1,17 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Ionic: serve",
+      "type": "shell",
+      "command": "ionic serve",
+      "problemMatcher": []
+    },
+    {
+      "label": "Ionic: build",
+      "type": "shell",
+      "command": "ionic build",
+      "problemMatcher": []
+    }
+  ]
+}
